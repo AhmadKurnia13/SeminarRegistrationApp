@@ -20,6 +20,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".DashboardActivity" />
+        <activity android:name=".FormPendaftaranActivity" />
+        <activity android:name=".HasilActivity" />
     </application>
 
 </manifest>
